@@ -15,8 +15,8 @@ A curated list of awesome software and resources around MEI
 * [MEIGarage](https://github.com/Edirom/MEIGarage) – webservice and RESTful service to transform, convert and validate various formats, focussing on the MEI format
 * [MerMEId](https://github.com/Edirom/MerMEId) – Metadata Editor and Repository for MEI Data
 * [mei-friend](https://github.com/Signature-Sound-Vienna/mei-friend-online) – The mei-friend Web Application: Editing MEI in the Browser
-  * [mei-friend package for Atom](https://github.com/trompamusic/mei-friend) – This package is an Atom version of the mei-friend web application
-* [MEI Viewer](https://github.com/sonovice/mei-viewer-vscode) – Live Preview of MEI files in [Visual Studio Code](https://code.visualstudio.com/)
+  * <s>[mei-friend package for Atom](https://github.com/trompamusic/mei-friend) – This package is an Atom version of the mei-friend web application</s>
+* [MEI Viewer](https://github.com/sonovice/mei-viewer-vscode) – Live Preview of MEI files in [Visual Studio Code](https://code.visualstudio.com/) (archived)
 * [MEI2PAE](https://github.com/rettinghaus/mei2pae) – Little XSLT to extract short incipits from MEI files encoded with Plaine and Easie Code.
 
 ### Schema
